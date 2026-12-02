@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" 
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg
+    ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+            font-family: sans-serif;
+        }
+        a {
+            text-decoration: none;
+        }
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: black;
+            color: white;
+
+        }
+        .user_info img {
+            width: 70px;
+            height: 70px;
+        }
+        .user_info {
+            display: flex;
+            align-items: center;
+        }
+        .nav_links a {
+            color: white;
+        }
+        .nav_links {
+            width: 50%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .title {
+            line-height: 0.4;
+        }
+        .about_container {
+            background-color: rgba(0, 0, 0, 0.747);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 3% 5%;
+        }
+        .about h1 {
+            font-size: 3.5rem;
+            margin: 0%;
+        }
+        .about span {
+            color: green;
+        }
+        .btn-group button {
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+        .btn-group a {
+            color: white;
+        }
+        .btn-group button:hover {
+            border: none;
+            background-color: green;
+        }
+        .projects_container {
+            background-color: rgb(0, 0, 0);
+            color: white;
+            padding: 3% 5%;
+        }
+        .projects_container h1, .educational_container h1  {
+            margin: 0px;
+            text-align: center;
+            margin-bottom: 20px;
+
+        }
+        .card-container {
+            display: flex;
+            gap: 10px;
+        }
+        .card img {
+            width: 250px;
+            height: 250px;
+
+        }
+        .card {
+            border: 2px solid rgba(255, 255, 255, 0.493);
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .card p  {
+            color: grey;
+        }
+        .card button {
+            padding: 10px;
+            background-color: inherit;
+            border: 2px solid grey;
+            border-radius: 5px;
+        }
+        .card a {
+            color: green;
+        }
+        .educational_container {
+            background-color: rgba(0, 0, 0, 0.701);
+            padding: 3% 5%;
+            color: white;
+        }
+        .educational_container table {
+            width: 100%;
+        }
+        .educational_container table,
+        .educational_container tr,
+        .educational_container th,
+        .educational_container td  {
+            padding: 15px;
+        }
+    .educational_container th {
+        background-color: green;
+    }
+    .educational_container tr,.educational_container th, .educational_container td {
+        text-align: center;
+    }
+    .acheivments-contact-container {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: rgba(0, 0, 0, 0.703);
+        color: gray;
+        padding: 3% 5%;
+        line-height: 1.8;
+    }
+    .acheivments-container,.contact-container {
+        width: 40%;
+    }
+    .acheivments-contact-container h1 {
+        margin: 0px;
+        color: white;
+    }
+    .acheivments-container ul {
+        margin: 0px;
+        padding: 0px;
+        list-style-type: none;
+    }
+    .acheivments-contact-container i {
+        color:green
+    }
+    .acheivments-container {
+        border-width: thin;
+        border-right-style: solid;
+    }
+    .contact-container a {
+        color: gray;
+    }
+    .what-container {
+        background-color: rgb(0, 0, 0);
+        color: white;
+        padding: 2% 5%;
+    }
+    .what-container h1  {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .do-container  {
+        display: flex;
+    }
+    .do-card {
+        border: 1px solid rgba(255, 255, 255, 0.188);
+        margin: 1% 1% 1% 1%;
+        padding: 1% 1%;
+        text-align: center;
+    }
+    .do-card span {
+       font-size: 80px;
+    }
+    .do-card p {
+        color: gray;
+    }
+    .do-card h6 {
+        color: white;
+        font-size: medium;
+    }
+
+    
+
+    </style>
+</head>
+<body>
+    <div class ="navigation"> 
+        <div class="user_info">
+            <img src="https://www.placements.codegnan.com/codegnan-logo/circle-logo.webp" 
+                 alt="logo_image"/>
+            <div class="title">
+                <h1>Mastan Bee</h1>
+                <p>web developer | python full stack developer</p>
+            </div>
+        </div>
+        <div class="nav_links">
+            <a href="">About Me</a>
+            <a href="">Acheivments</a>
+            <a href="">Education</a>
+            <a href="">Projects</a>
+            <a href="">Contact</a>
+        </div>
+    </div>
+
+
+    <div class ="about_container">
+        <div class="about">
+            <h1>Hi, I'm <span>Mastan Bee</span></h1>
+            <h2>I biuld simple and clean websites</h2>
+            <p>I am a web developer student who love to build a responsive web pages. <br/> 
+                web developer student who love to build a responsive web pages</p>
+            <div class="btn-group">
+                <button>
+                    <a href="">View Projects</a>
+                </button>
+                <button>
+                    <a href="">Download CV</a>
+                </button>
+
+            </div>
+        </div>
+        <img src="./BUJJI-1.jpeg" width="20%" alt="profile_picture">
+    </div>
+
+    <div class="projects_container">
+        <h1>Projects</h1>
+        <div class="card-container">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/
+                images?q=tbn:ANd9GcSc5m3B_6rlKFS1T0Ujvl8bvD0dl0_a8shks8uNT4fltIF_kjboGjhNEJM&s=10" alt="portfoilo" />
+                <h3>1.portfoilo website</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Exercitationem esse dolor ratione ex optio tenetur pariatur</p>
+                <button><a href="">View project</a></button>
+           </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/
+                images?q=tbn:ANd9GcTAUXFBOb3b66UfF_t5WA-_9ezEim7ewwS59z-dJqEHqg&s=10" alt="Registration"/>
+                <h3>2. Student Registration Form</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                    Exercitationem esse dolor ratione ex optio tenetur pariatur 
+                </p>
+                <button><a href="">View project</a></button>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/
+                images?q=tbn:ANd9GcTAUXFBOb3b66UfF_t5WA-_9ezEim7ewwS59z-dJqEHqg&s=10" alt="Caluculator"/>
+                <h3>3.Caluculator</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                    Exercitationem esse dolor ratione ex optio tenetur pariatur 
+                </p>
+                <button><a href="">View project</a></button>
+            </div>
+        </div>
+    </div>
+
+     <div class="educational_container">
+        <h1>Education</h1>
+        <table border="1px" style="border-collapse: collapse;">
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>Btech</td>
+                <td>KITS</td>
+                <td>2026</td>
+                <td>guntur</td>
+            </tr>
+            <tr>
+                <td>Intermediate</td>
+                <td>Sri chaityana</td>
+                <td>2022</td>
+                <td>guntur</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="what-container">
+        <h1>What I Do</h1>
+        <div class="do-container">
+            <div class="do-card">
+                <span style="color: green;"><i class="fa-solid fa-desktop"></i></span>
+                <h6>Web Design</h6>
+                <p>Design Clean and attractive websites taht provide great iuser experience</p>
+            </div>
+            <div class="do-card">
+                <span style="color: green;"><i class="fa-solid fa-code"></i></span>
+                <h6>Development</h6>
+                <p>Build responsive and functional websites using modern technologies</p>
+            </div>
+            <div class="do-card">
+                <span style="color: green;"><i class="fa-solid fa-palette"></i></span>
+                <h6>UI/UX Design</h6>
+                <p>Create simple and user-friendly designs that look great on all devices</p>
+            </div>
+            <div class="do-card">
+                <span style="color: green;"><i class="fa-solid fa-chart-line"></i></span>
+                <h6>SEO & Analytics</h6>
+                <p>Improve website visibility and tracj performance with smart strategies</p>
+            </div>
+            <div class="do-card">
+                <span style="color: green;"><i class="fa-solid fa-rocket"></i></span>
+                <h6>performance</h6>
+                <p>Optimize website for speed and ensure smooth performance</p>
+            </div>
+            <div class="do-card">
+                <span style="color: green;"><i class="fa-solid fa-headset"></i></span>
+                <h6>Support</h6>
+                <p>Provide support and maintainance to keep websites running smoothly</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="acheivments-contact-container">
+        <div class="acheivments-container">
+            <h1>Acheivments</h1>
+            <ul>
+                <li><i class="fa-solid fa-circle-check"></i>Fudamentals</li>
+                <li><i class="fa-solid fa-circle-check"></i>Problem Solving</li>
+                <li><i class="fa-solid fa-circle-check"></i>Projects</li>
+                <li><i class="fa-solid fa-circle-check"></i>Learning</li>
+            </ul>
+        </div>
+        <div class="contact-container">
+            <h1>Contact</h1>
+            <div>
+                <i class="fa-solid fa-envelope"></i> Email: <a href="">massu@gmail.com</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-github"></i> Github: <a href="">https://www.github.com</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-globe"></i> website: <a href="">https://www.google.com</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-location-dot"></i> Location : guntur,AP,India
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>
